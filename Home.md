@@ -2,7 +2,7 @@ Welcome to the szoftver_rendszerek_modellezese wiki!
 
 PletykaFészek
 
-Egy hítömörítő oldal, amely átfésül egy létező híroldalt, egy új felületen megjeleníti a cikkeket, és egy címkével látja el azokat, az szerint, hogy rossz vagy jó hír.
+Egy hírtömörítő oldal, amely átfésül egy létező híroldalt, egy új felületen megjeleníti a cikkeket, és egy címkével látja el azokat, az szerint, hogy rossz vagy jó hír.
 
 Használt technológiák:
 Python - logic
